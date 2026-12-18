@@ -30,6 +30,8 @@ subtrees:
   entries:
   - url: https://rocm.blogs.amd.com/artificial-intelligence/rocm-genesis-quadrants/README.html
     title: ROCm Quadrants and Genesis blog
+  - url: https://rocm.blogs.amd.com/artificial-intelligence/mujoco-warp/README.html
+    title: ROCm Warp and MuJoCo Warp blog
 
 - caption: About
   entries:

@@ -52,3 +52,4 @@ research and production pipelines with minimal friction.
   .. grid-item-card:: Resources
 
     * `Quadrants and Genesis on ROCm blog <https://rocm.blogs.amd.com/artificial-intelligence/rocm-genesis-quadrants/README.html>`__
+    * `Warp and MuJoCo Warp on ROCm blog <https://rocm.blogs.amd.com/artificial-intelligence/mujoco-warp/README.html>`__ 
